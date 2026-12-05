@@ -3,16 +3,14 @@
 I write detections, run the attacks that should trigger them, and publish the
 evidence — including the cases my own rules miss.
 
-**Live repositories**
+**Repositories**
 
 | Repo | What it is |
 |---|---|
 | [soc-detection-lab](https://github.com/nad1102/soc-detection-lab) | 5 ATT&CK detections as Sigma + KQL + EQL, each validated before shipping |
+| [detection-engineering-casebook](https://github.com/nad1102/detection-engineering-casebook) | 5 detections in 7 fixed sections, including what was tried first and what still misses |
 | [soc-investigation-reports-lab](https://github.com/nad1102/soc-investigation-reports-lab) | 3 Tier 1 reports: alert → evidence → timeline → decision → escalation |
 | [security-automation-tools](https://github.com/nad1102/security-automation-tools) | IOC enrichment and timeline builder, standard-library Python, run on real lab exports |
-
-**In progress:** a detection-engineering casebook (7 sections per detection,
-including known gaps) and an ELK threat-intelligence thesis.
 
 **How I work**
 
