@@ -3,7 +3,7 @@
 I write detections, run the attacks that should trigger them, and publish the
 evidence — including the cases my own rules miss.
 
-**Repositories**
+**Live repositories**
 
 | Repo | What it is |
 |---|---|
